@@ -58,7 +58,7 @@
 - **Сайт:** [luckylasso.pro](https://luckylasso.pro)
 - **Поддержка:** [support@luckylasso.pro](mailto:support@luckylasso.pro)
 - **Правовая информация:** [Политика конфиденциальности](https://luckylasso.pro/privacy-policy) · [Согласие на обработку ПД](https://luckylasso.pro/personal-data-consent)
-- **Оператор платформы:** ИП Зайцев С.В.
+- **ИП Зайцев С.В.**
 
 ---
 
@@ -94,7 +94,7 @@
 - **Website:** [luckylasso.pro](https://luckylasso.pro)
 - **Support:** [support@luckylasso.pro](mailto:support@luckylasso.pro)
 - **Legal:** [Privacy Policy](https://luckylasso.pro/privacy-policy) · [Personal Data Consent](https://luckylasso.pro/personal-data-consent)
-- **Platform operator:** Individual Entrepreneur S.V. Zaitsev
+- **Individual Entrepreneur S.V. Zaitsev**
 
 ---
 
