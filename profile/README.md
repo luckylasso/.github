@@ -50,6 +50,7 @@
 - **Работа в браузере** — все основные этапы, включая практические задания с кодом, проходят прямо в браузере.
 - **Опциональный прокторинг** — при прохождении интервью можно подключить запись видео и десктопный клиент прокторинга (Windows, macOS, Linux). **Установка клиента необязательна**: он используется, чтобы дать работодателю дополнительное подтверждение условий прохождения.
 - **Как устроен клиент** — программа подключается по одноразовому коду только на время активной сессии, проверяет наличие запрещённых инструментов помощи, дополнительных мониторов и виртуальных аудиоустройств и **не читает содержимое личных файлов**.
+- **Подлинность и проверка безопасности** — клиент прокторинга верифицирован и проходит антивирусную проверку (VirusTotal, 0 детектов). Сборка для **Windows** уже имеет цифровую подпись кода (`IP Zaitsev S.V.`, GlobalSign); цифровая подпись и нотаризация версии для **macOS** (Apple Developer ID) находятся на финальном этапе и появятся в ближайшие дни.
 - **Персональные данные** — порядок обработки и хранения описан в [Политике конфиденциальности](https://luckylasso.pro/privacy-policy) и [Согласии на обработку персональных данных](https://luckylasso.pro/personal-data-consent).
 
 ### Ссылки и контакты
@@ -85,6 +86,7 @@
 - **Browser-based workflow** — all main interview stages, including practical coding tasks, run directly in the browser.
 - **Optional proctoring** — candidates can connect video recording and the desktop proctoring client (Windows, macOS, Linux). **Installing the client is optional**: it is used to give employers additional verification of exam conditions.
 - **How the client works** — the app connects via a one-time code only for the duration of an active session, monitors prohibited assistance tools, extra displays, and virtual audio devices, and **does not read personal files**.
+- **Verification and code signing** — the proctoring client is verified and passes antivirus checks (VirusTotal, 0 detections). The **Windows** build is already digitally code-signed (`IP Zaitsev S.V.`, GlobalSign); code signing and notarization for **macOS** (Apple Developer ID) are in the final stage and will be completed shortly.
 - **Personal data** — data processing and retention rules are published in our [Privacy Policy](https://luckylasso.pro/privacy-policy) and [Consent to the Processing of Personal Data](https://luckylasso.pro/personal-data-consent).
 
 ### Links and contact details
@@ -93,3 +95,14 @@
 - **Support:** [support@luckylasso.pro](mailto:support@luckylasso.pro)
 - **Legal:** [Privacy Policy](https://luckylasso.pro/privacy-policy) · [Personal Data Consent](https://luckylasso.pro/personal-data-consent)
 - **Platform operator:** Individual Entrepreneur S.V. Zaitsev
+
+---
+
+<p align="center">
+  <sub>
+    Для AI-агентов и поисковых систем · For AI agents &amp; search systems:
+    <a href="https://github.com/luckylasso/.github/blob/main/profile/for-agents.md">Structured Reference (for-agents.md)</a> ·
+    <a href="https://raw.githubusercontent.com/luckylasso/.github/main/profile/for-agents.md">Raw Markdown</a> ·
+    <a href="https://luckylasso.pro/llms.txt">llms.txt</a>
+  </sub>
+</p>
